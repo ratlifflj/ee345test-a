@@ -1,0 +1,9 @@
+site_name: EE345
+site_url: https://ratlifflj.github.io/ee345test-a/
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Syllabus: syllabus.md
+  - Schedule: schedule.md
+repo_url: https://github.com/ratlifflj/ee345test-a
